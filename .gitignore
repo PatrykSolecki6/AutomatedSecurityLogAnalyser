@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+output/
+notification_errors.log
+.env
+.venv/
+sample_logs/live_auth.jsonl
